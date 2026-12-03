@@ -364,8 +364,58 @@
           "sections": [
             {
               "id": "6.1",
+              "title": "Flatland",
+              "file": "01-flatland.md"
+            },
+            {
+              "id": "6.2",
+              "title": "Cross Sections",
+              "file": "02-cross-sections.md"
+            },
+            {
+              "id": "6.3",
+              "title": "Projections",
+              "file": "03-projections.md"
+            },
+            {
+              "id": "6.4",
+              "title": "Nets",
+              "file": "04-nets.md"
+            },
+            {
+              "id": "6.5",
+              "title": "Schlegel Diagrams",
+              "file": "05-schlegel-diagrams.md"
+            },
+            {
+              "id": "6.6",
+              "title": "Time and Animation",
+              "file": "06-time-and-animation.md"
+            },
+            {
+              "id": "6.7",
+              "title": "Color and Size",
+              "file": "07-color-and-size.md"
+            },
+            {
+              "id": "6.8",
+              "title": "Plotting Data",
+              "file": "08-plotting-data.md"
+            },
+            {
+              "id": "6.9",
+              "title": "Rotating Projections",
+              "file": "09-rotating-projections.md"
+            },
+            {
+              "id": "6.10",
+              "title": "Limits",
+              "file": "10-limits.md"
+            },
+            {
+              "id": "6.11",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "11-exercises.md"
             }
           ]
         },
@@ -376,8 +426,58 @@
           "sections": [
             {
               "id": "7.1",
+              "title": "Separation",
+              "file": "01-separation.md"
+            },
+            {
+              "id": "7.2",
+              "title": "Dimension 1",
+              "file": "02-dimension-1.md"
+            },
+            {
+              "id": "7.3",
+              "title": "Dimension 2",
+              "file": "03-dimension-2.md"
+            },
+            {
+              "id": "7.4",
+              "title": "Dimension 3",
+              "file": "04-dimension-3.md"
+            },
+            {
+              "id": "7.5",
+              "title": "Knots",
+              "file": "05-knots.md"
+            },
+            {
+              "id": "7.6",
+              "title": "Tricolorability",
+              "file": "06-tricolorability.md"
+            },
+            {
+              "id": "7.7",
+              "title": "Links",
+              "file": "07-links.md"
+            },
+            {
+              "id": "7.8",
+              "title": "Dimension 4",
+              "file": "08-dimension-4.md"
+            },
+            {
+              "id": "7.9",
+              "title": "Degrees of Freedom",
+              "file": "09-degrees-of-freedom.md"
+            },
+            {
+              "id": "7.10",
+              "title": "Comparison",
+              "file": "10-comparison.md"
+            },
+            {
+              "id": "7.11",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "11-exercises.md"
             }
           ]
         },
@@ -388,8 +488,53 @@
           "sections": [
             {
               "id": "8.1",
+              "title": "The Vanishing Ball",
+              "file": "01-the-vanishing-ball.md"
+            },
+            {
+              "id": "8.2",
+              "title": "Ball in a Cube",
+              "file": "02-ball-in-a-cube.md"
+            },
+            {
+              "id": "8.3",
+              "title": "Near the Surface",
+              "file": "03-near-the-surface.md"
+            },
+            {
+              "id": "8.4",
+              "title": "Near the Equator",
+              "file": "04-near-the-equator.md"
+            },
+            {
+              "id": "8.5",
+              "title": "Cube Diagonals",
+              "file": "05-cube-diagonals.md"
+            },
+            {
+              "id": "8.6",
+              "title": "Corner Spheres",
+              "file": "06-corner-spheres.md"
+            },
+            {
+              "id": "8.7",
+              "title": "Nearly Perpendicular",
+              "file": "07-nearly-perpendicular.md"
+            },
+            {
+              "id": "8.8",
+              "title": "Random Distances",
+              "file": "08-random-distances.md"
+            },
+            {
+              "id": "8.9",
+              "title": "Simplex Volume",
+              "file": "09-simplex-volume.md"
+            },
+            {
+              "id": "8.10",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "10-exercises.md"
             }
           ]
         },
@@ -400,8 +545,58 @@
           "sections": [
             {
               "id": "9.1",
+              "title": "Gluing",
+              "file": "01-gluing.md"
+            },
+            {
+              "id": "9.2",
+              "title": "Möbius Strips",
+              "file": "02-mobius-strips.md"
+            },
+            {
+              "id": "9.3",
+              "title": "Closed Surfaces",
+              "file": "03-closed-surfaces.md"
+            },
+            {
+              "id": "9.4",
+              "title": "Orientability",
+              "file": "04-orientability.md"
+            },
+            {
+              "id": "9.5",
+              "title": "Euler Characteristic",
+              "file": "05-euler-characteristic.md"
+            },
+            {
+              "id": "9.6",
+              "title": "Wraparound Worlds",
+              "file": "06-wraparound-worlds.md"
+            },
+            {
+              "id": "9.7",
+              "title": "Curvature",
+              "file": "07-curvature.md"
+            },
+            {
+              "id": "9.8",
+              "title": "Manifolds",
+              "file": "08-manifolds.md"
+            },
+            {
+              "id": "9.9",
+              "title": "Higher Gluing",
+              "file": "09-higher-gluing.md"
+            },
+            {
+              "id": "9.10",
+              "title": "Invariants",
+              "file": "10-invariants.md"
+            },
+            {
+              "id": "9.11",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "11-exercises.md"
             }
           ]
         },
@@ -412,8 +607,48 @@
           "sections": [
             {
               "id": "10.1",
+              "title": "Rotations",
+              "file": "01-rotations.md"
+            },
+            {
+              "id": "10.2",
+              "title": "Reflections",
+              "file": "02-reflections.md"
+            },
+            {
+              "id": "10.3",
+              "title": "Mirror Images",
+              "file": "03-mirror-images.md"
+            },
+            {
+              "id": "10.4",
+              "title": "Double Rotations",
+              "file": "04-double-rotations.md"
+            },
+            {
+              "id": "10.5",
+              "title": "Rotation Planes",
+              "file": "05-rotation-planes.md"
+            },
+            {
+              "id": "10.6",
+              "title": "Fixed Axes",
+              "file": "06-fixed-axes.md"
+            },
+            {
+              "id": "10.7",
+              "title": "Composition",
+              "file": "07-composition.md"
+            },
+            {
+              "id": "10.8",
+              "title": "Cube Symmetries",
+              "file": "08-cube-symmetries.md"
+            },
+            {
+              "id": "10.9",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "09-exercises.md"
             }
           ]
         },
@@ -424,8 +659,53 @@
           "sections": [
             {
               "id": "11.1",
+              "title": "Convexity",
+              "file": "01-convexity.md"
+            },
+            {
+              "id": "11.2",
+              "title": "Polygons and Polyhedra",
+              "file": "02-polygons-and-polyhedra.md"
+            },
+            {
+              "id": "11.3",
+              "title": "Platonic Solids",
+              "file": "03-platonic-solids.md"
+            },
+            {
+              "id": "11.4",
+              "title": "Regular 4-Polytopes",
+              "file": "04-regular-4-polytopes.md"
+            },
+            {
+              "id": "11.5",
+              "title": "Higher Polytopes",
+              "file": "05-higher-polytopes.md"
+            },
+            {
+              "id": "11.6",
+              "title": "Duality",
+              "file": "06-duality.md"
+            },
+            {
+              "id": "11.7",
+              "title": "Counting Faces",
+              "file": "07-counting-faces.md"
+            },
+            {
+              "id": "11.8",
+              "title": "Truncation",
+              "file": "08-truncation.md"
+            },
+            {
+              "id": "11.9",
+              "title": "Symmetry Counts",
+              "file": "09-symmetry-counts.md"
+            },
+            {
+              "id": "11.10",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "10-exercises.md"
             }
           ]
         },
@@ -436,8 +716,53 @@
           "sections": [
             {
               "id": "12.1",
+              "title": "Regular Tilings",
+              "file": "01-regular-tilings.md"
+            },
+            {
+              "id": "12.2",
+              "title": "Other Tilings",
+              "file": "02-other-tilings.md"
+            },
+            {
+              "id": "12.3",
+              "title": "Honeycombs in 3D",
+              "file": "03-honeycombs-in-3d.md"
+            },
+            {
+              "id": "12.4",
+              "title": "Higher Honeycombs",
+              "file": "04-higher-honeycombs.md"
+            },
+            {
+              "id": "12.5",
+              "title": "Lattices",
+              "file": "05-lattices.md"
+            },
+            {
+              "id": "12.6",
+              "title": "Sphere Packing",
+              "file": "06-sphere-packing.md"
+            },
+            {
+              "id": "12.7",
+              "title": "Voronoi Cells",
+              "file": "07-voronoi-cells.md"
+            },
+            {
+              "id": "12.8",
+              "title": "Space-Filling Curves",
+              "file": "08-space-filling-curves.md"
+            },
+            {
+              "id": "12.9",
+              "title": "Hyperbolic Tilings",
+              "file": "09-hyperbolic-tilings.md"
+            },
+            {
+              "id": "12.10",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "10-exercises.md"
             }
           ]
         },
@@ -448,8 +773,48 @@
           "sections": [
             {
               "id": "13.1",
+              "title": "Cross Product",
+              "file": "01-cross-product.md"
+            },
+            {
+              "id": "13.2",
+              "title": "Division Algebras",
+              "file": "02-division-algebras.md"
+            },
+            {
+              "id": "13.3",
+              "title": "Why 1, 2, 4, 8",
+              "file": "03-why-1-2-4-8.md"
+            },
+            {
+              "id": "13.4",
+              "title": "Dimension 4",
+              "file": "04-dimension-4.md"
+            },
+            {
+              "id": "13.5",
+              "title": "Dimensions 8 and 24",
+              "file": "05-dimensions-8-and-24.md"
+            },
+            {
+              "id": "13.6",
+              "title": "Hairy Ball Theorem",
+              "file": "06-hairy-ball-theorem.md"
+            },
+            {
+              "id": "13.7",
+              "title": "Hopf Fibration",
+              "file": "07-hopf-fibration.md"
+            },
+            {
+              "id": "13.8",
+              "title": "Exotic $\\R^4$",
+              "file": "08-exotic-r4.md"
+            },
+            {
+              "id": "13.9",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "09-exercises.md"
             }
           ]
         }
@@ -466,8 +831,43 @@
           "sections": [
             {
               "id": "14.1",
+              "title": "Several Variables",
+              "file": "01-several-variables.md"
+            },
+            {
+              "id": "14.2",
+              "title": "Gradients",
+              "file": "02-gradients.md"
+            },
+            {
+              "id": "14.3",
+              "title": "Optimization",
+              "file": "03-optimization.md"
+            },
+            {
+              "id": "14.4",
+              "title": "Multiple Integrals",
+              "file": "04-multiple-integrals.md"
+            },
+            {
+              "id": "14.5",
+              "title": "Volume by Slicing",
+              "file": "05-volume-by-slicing.md"
+            },
+            {
+              "id": "14.6",
+              "title": "Hyperspherical Coordinates",
+              "file": "06-hyperspherical-coordinates.md"
+            },
+            {
+              "id": "14.7",
+              "title": "Gaussian Integral",
+              "file": "07-gaussian-integral.md"
+            },
+            {
+              "id": "14.8",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "08-exercises.md"
             }
           ]
         },
@@ -478,8 +878,43 @@
           "sections": [
             {
               "id": "15.1",
+              "title": "Span and Dimension",
+              "file": "01-span-and-dimension.md"
+            },
+            {
+              "id": "15.2",
+              "title": "Dot Product",
+              "file": "02-dot-product.md"
+            },
+            {
+              "id": "15.3",
+              "title": "Matrices",
+              "file": "03-matrices.md"
+            },
+            {
+              "id": "15.4",
+              "title": "Determinants",
+              "file": "04-determinants.md"
+            },
+            {
+              "id": "15.5",
+              "title": "Orthogonal Matrices",
+              "file": "05-orthogonal-matrices.md"
+            },
+            {
+              "id": "15.6",
+              "title": "Eigenvalues",
+              "file": "06-eigenvalues.md"
+            },
+            {
+              "id": "15.7",
+              "title": "Singular Values",
+              "file": "07-singular-values.md"
+            },
+            {
+              "id": "15.8",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "08-exercises.md"
             }
           ]
         },
@@ -490,8 +925,48 @@
           "sections": [
             {
               "id": "16.1",
+              "title": "Random Points",
+              "file": "01-random-points.md"
+            },
+            {
+              "id": "16.2",
+              "title": "Distance Concentration",
+              "file": "02-distance-concentration.md"
+            },
+            {
+              "id": "16.3",
+              "title": "Random Directions",
+              "file": "03-random-directions.md"
+            },
+            {
+              "id": "16.4",
+              "title": "Gaussian Shell",
+              "file": "04-gaussian-shell.md"
+            },
+            {
+              "id": "16.5",
+              "title": "Monte Carlo",
+              "file": "05-monte-carlo.md"
+            },
+            {
+              "id": "16.6",
+              "title": "Pólya's Walk",
+              "file": "06-polyas-walk.md"
+            },
+            {
+              "id": "16.7",
+              "title": "Multivariate Gaussians",
+              "file": "07-multivariate-gaussians.md"
+            },
+            {
+              "id": "16.8",
+              "title": "Johnson–Lindenstrauss",
+              "file": "08-johnson-lindenstrauss.md"
+            },
+            {
+              "id": "16.9",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "09-exercises.md"
             }
           ]
         },
@@ -502,8 +977,43 @@
           "sections": [
             {
               "id": "17.1",
+              "title": "Hypercube Graphs",
+              "file": "01-hypercube-graphs.md"
+            },
+            {
+              "id": "17.2",
+              "title": "Shortest Paths",
+              "file": "02-shortest-paths.md"
+            },
+            {
+              "id": "17.3",
+              "title": "Gray Codes",
+              "file": "03-gray-codes.md"
+            },
+            {
+              "id": "17.4",
+              "title": "Polytope Graphs",
+              "file": "04-polytope-graphs.md"
+            },
+            {
+              "id": "17.5",
+              "title": "Euler's Formula",
+              "file": "05-eulers-formula.md"
+            },
+            {
+              "id": "17.6",
+              "title": "Coloring",
+              "file": "06-coloring.md"
+            },
+            {
+              "id": "17.7",
+              "title": "Far-Apart Vertices",
+              "file": "07-far-apart-vertices.md"
+            },
+            {
+              "id": "17.8",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "08-exercises.md"
             }
           ]
         },
@@ -514,8 +1024,38 @@
           "sections": [
             {
               "id": "18.1",
+              "title": "Spacetime",
+              "file": "01-spacetime.md"
+            },
+            {
+              "id": "18.2",
+              "title": "Phase Space",
+              "file": "02-phase-space.md"
+            },
+            {
+              "id": "18.3",
+              "title": "Extra Dimensions",
+              "file": "03-extra-dimensions.md"
+            },
+            {
+              "id": "18.4",
+              "title": "Shape of the Universe",
+              "file": "04-shape-of-the-universe.md"
+            },
+            {
+              "id": "18.5",
+              "title": "Rotations in Physics",
+              "file": "05-rotations-in-physics.md"
+            },
+            {
+              "id": "18.6",
+              "title": "Bloch Sphere",
+              "file": "06-bloch-sphere.md"
+            },
+            {
+              "id": "18.7",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "07-exercises.md"
             }
           ]
         },
@@ -526,8 +1066,43 @@
           "sections": [
             {
               "id": "19.1",
+              "title": "Data as Points",
+              "file": "01-data-as-points.md"
+            },
+            {
+              "id": "19.2",
+              "title": "Distance and Similarity",
+              "file": "02-distance-and-similarity.md"
+            },
+            {
+              "id": "19.3",
+              "title": "Nearest Neighbors",
+              "file": "03-nearest-neighbors.md"
+            },
+            {
+              "id": "19.4",
+              "title": "PCA",
+              "file": "04-pca.md"
+            },
+            {
+              "id": "19.5",
+              "title": "Computer Graphics",
+              "file": "05-computer-graphics.md"
+            },
+            {
+              "id": "19.6",
+              "title": "Error-Correcting Codes",
+              "file": "06-error-correcting-codes.md"
+            },
+            {
+              "id": "19.7",
+              "title": "Lattice Cryptography",
+              "file": "07-lattice-cryptography.md"
+            },
+            {
+              "id": "19.8",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "08-exercises.md"
             }
           ]
         },
@@ -538,8 +1113,33 @@
           "sections": [
             {
               "id": "20.1",
+              "title": "Robotics",
+              "file": "01-robotics.md"
+            },
+            {
+              "id": "20.2",
+              "title": "Linear Programming",
+              "file": "02-linear-programming.md"
+            },
+            {
+              "id": "20.3",
+              "title": "Gradient Descent",
+              "file": "03-gradient-descent.md"
+            },
+            {
+              "id": "20.4",
+              "title": "Color Spaces",
+              "file": "04-color-spaces.md"
+            },
+            {
+              "id": "20.5",
+              "title": "Signal Space",
+              "file": "05-signal-space.md"
+            },
+            {
+              "id": "20.6",
               "title": "Exercises",
-              "file": "01-exercises.md"
+              "file": "06-exercises.md"
             }
           ]
         }
