@@ -1,0 +1,575 @@
+{
+  "title": "The Fourth Dimension",
+  "subtitle": "",
+  "parts": [
+    {
+      "number": 1,
+      "title": "Fundamentals",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "One Dimension",
+          "sections": [
+            {
+              "id": "1.1",
+              "title": "Number Line",
+              "file": "01-number-line.md"
+            },
+            {
+              "id": "1.2",
+              "title": "Distance",
+              "file": "02-distance.md"
+            },
+            {
+              "id": "1.3",
+              "title": "Flats, Slices, and Boundaries",
+              "file": "03-flats-slices-and-boundaries.md"
+            },
+            {
+              "id": "1.4",
+              "title": "Cubes",
+              "file": "04-cubes.md"
+            },
+            {
+              "id": "1.5",
+              "title": "Simplices",
+              "file": "05-simplices.md"
+            },
+            {
+              "id": "1.6",
+              "title": "Balls and Spheres",
+              "file": "06-balls-and-spheres.md"
+            },
+            {
+              "id": "1.7",
+              "title": "Constructing Shapes",
+              "file": "07-constructing-shapes.md"
+            },
+            {
+              "id": "1.8",
+              "title": "Scaling",
+              "file": "08-scaling.md"
+            },
+            {
+              "id": "1.9",
+              "title": "Symmetry",
+              "file": "09-symmetry.md"
+            },
+            {
+              "id": "1.10",
+              "title": "Exercises",
+              "file": "10-exercises.md"
+            }
+          ],
+          "dir": "ch01"
+        },
+        {
+          "number": 2,
+          "title": "Two Dimensions",
+          "sections": [
+            {
+              "id": "2.1",
+              "title": "Number Lines",
+              "file": "01-number-lines.md"
+            },
+            {
+              "id": "2.2",
+              "title": "Vectors",
+              "file": "02-vectors.md"
+            },
+            {
+              "id": "2.3",
+              "title": "Distance",
+              "file": "03-distance.md"
+            },
+            {
+              "id": "2.4",
+              "title": "Coordinate Systems",
+              "file": "04-coordinate-systems.md"
+            },
+            {
+              "id": "2.5",
+              "title": "Flats, Slices, and Boundaries",
+              "file": "05-flats-slices-and-boundaries.md"
+            },
+            {
+              "id": "2.6",
+              "title": "Cubes",
+              "file": "06-cubes.md"
+            },
+            {
+              "id": "2.7",
+              "title": "Simplices",
+              "file": "07-simplices.md"
+            },
+            {
+              "id": "2.8",
+              "title": "Balls and Spheres",
+              "file": "08-balls-and-spheres.md"
+            },
+            {
+              "id": "2.9",
+              "title": "Constructing Shapes",
+              "file": "09-constructing-shapes.md"
+            },
+            {
+              "id": "2.10",
+              "title": "Scaling",
+              "file": "10-scaling.md"
+            },
+            {
+              "id": "2.11",
+              "title": "Rotations",
+              "file": "11-rotations.md"
+            },
+            {
+              "id": "2.12",
+              "title": "Symmetry",
+              "file": "12-symmetry.md"
+            },
+            {
+              "id": "2.13",
+              "title": "Exercises",
+              "file": "13-exercises.md"
+            }
+          ],
+          "dir": "ch02"
+        },
+        {
+          "number": 3,
+          "title": "Three Dimensions",
+          "sections": [
+            {
+              "id": "3.1",
+              "title": "Number Lines",
+              "file": "01-number-lines.md"
+            },
+            {
+              "id": "3.2",
+              "title": "Vectors",
+              "file": "02-vectors.md"
+            },
+            {
+              "id": "3.3",
+              "title": "Distance",
+              "file": "03-distance.md"
+            },
+            {
+              "id": "3.4",
+              "title": "Coordinate Systems",
+              "file": "04-coordinate-systems.md"
+            },
+            {
+              "id": "3.5",
+              "title": "Flats, Slices, and Boundaries",
+              "file": "05-flats-slices-and-boundaries.md"
+            },
+            {
+              "id": "3.6",
+              "title": "Cubes",
+              "file": "06-cubes.md"
+            },
+            {
+              "id": "3.7",
+              "title": "Simplices",
+              "file": "07-simplices.md"
+            },
+            {
+              "id": "3.8",
+              "title": "Balls and Spheres",
+              "file": "08-balls-and-spheres.md"
+            },
+            {
+              "id": "3.9",
+              "title": "Constructing Shapes",
+              "file": "09-constructing-shapes.md"
+            },
+            {
+              "id": "3.10",
+              "title": "Scaling",
+              "file": "10-scaling.md"
+            },
+            {
+              "id": "3.11",
+              "title": "Rotations",
+              "file": "11-rotations.md"
+            },
+            {
+              "id": "3.12",
+              "title": "Symmetry",
+              "file": "12-symmetry.md"
+            },
+            {
+              "id": "3.13",
+              "title": "Exercises",
+              "file": "13-exercises.md"
+            }
+          ],
+          "dir": "ch03"
+        },
+        {
+          "number": 4,
+          "title": "Four Dimensions",
+          "sections": [
+            {
+              "id": "4.1",
+              "title": "Number Lines",
+              "file": "01-number-lines.md"
+            },
+            {
+              "id": "4.2",
+              "title": "Vectors",
+              "file": "02-vectors.md"
+            },
+            {
+              "id": "4.3",
+              "title": "Distance",
+              "file": "03-distance.md"
+            },
+            {
+              "id": "4.4",
+              "title": "Coordinate Systems",
+              "file": "04-coordinate-systems.md"
+            },
+            {
+              "id": "4.5",
+              "title": "Flats, Slices, and Boundaries",
+              "file": "05-flats-slices-and-boundaries.md"
+            },
+            {
+              "id": "4.6",
+              "title": "Cubes",
+              "file": "06-cubes.md"
+            },
+            {
+              "id": "4.7",
+              "title": "Simplices",
+              "file": "07-simplices.md"
+            },
+            {
+              "id": "4.8",
+              "title": "Balls and Spheres",
+              "file": "08-balls-and-spheres.md"
+            },
+            {
+              "id": "4.9",
+              "title": "Constructing Shapes",
+              "file": "09-constructing-shapes.md"
+            },
+            {
+              "id": "4.10",
+              "title": "Scaling",
+              "file": "10-scaling.md"
+            },
+            {
+              "id": "4.11",
+              "title": "Rotations",
+              "file": "11-rotations.md"
+            },
+            {
+              "id": "4.12",
+              "title": "Symmetry",
+              "file": "12-symmetry.md"
+            },
+            {
+              "id": "4.13",
+              "title": "Exercises",
+              "file": "13-exercises.md"
+            }
+          ],
+          "dir": "ch04"
+        },
+        {
+          "number": 5,
+          "title": "$n$ Dimensions",
+          "sections": [
+            {
+              "id": "5.1",
+              "title": "Number Lines",
+              "file": "01-number-lines.md"
+            },
+            {
+              "id": "5.2",
+              "title": "Vectors",
+              "file": "02-vectors.md"
+            },
+            {
+              "id": "5.3",
+              "title": "Distance",
+              "file": "03-distance.md"
+            },
+            {
+              "id": "5.4",
+              "title": "Coordinate Systems",
+              "file": "04-coordinate-systems.md"
+            },
+            {
+              "id": "5.5",
+              "title": "Flats, Slices, and Boundaries",
+              "file": "05-flats-slices-and-boundaries.md"
+            },
+            {
+              "id": "5.6",
+              "title": "Cubes",
+              "file": "06-cubes.md"
+            },
+            {
+              "id": "5.7",
+              "title": "Simplices",
+              "file": "07-simplices.md"
+            },
+            {
+              "id": "5.8",
+              "title": "Balls and Spheres",
+              "file": "08-balls-and-spheres.md"
+            },
+            {
+              "id": "5.9",
+              "title": "Constructing Shapes",
+              "file": "09-constructing-shapes.md"
+            },
+            {
+              "id": "5.10",
+              "title": "Scaling",
+              "file": "10-scaling.md"
+            },
+            {
+              "id": "5.11",
+              "title": "Rotations",
+              "file": "11-rotations.md"
+            },
+            {
+              "id": "5.12",
+              "title": "Symmetry",
+              "file": "12-symmetry.md"
+            },
+            {
+              "id": "5.13",
+              "title": "Exercises",
+              "file": "13-exercises.md"
+            }
+          ],
+          "dir": "ch05"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Exploration",
+      "chapters": [
+        {
+          "number": 6,
+          "title": "Visualization Methods",
+          "dir": "ch06",
+          "sections": [
+            {
+              "id": "6.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Properties of Dimensions One Through Four",
+          "dir": "ch07",
+          "sections": [
+            {
+              "id": "7.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Strange Behavior in Higher Dimensions",
+          "dir": "ch08",
+          "sections": [
+            {
+              "id": "8.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "The Shape of Space",
+          "dir": "ch09",
+          "sections": [
+            {
+              "id": "9.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Rotations and Mirror Images",
+          "dir": "ch10",
+          "sections": [
+            {
+              "id": "10.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Polytopes",
+          "dir": "ch11",
+          "sections": [
+            {
+              "id": "11.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Tilings and Filling Space",
+          "dir": "ch12",
+          "sections": [
+            {
+              "id": "12.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Special Dimensions",
+          "dir": "ch13",
+          "sections": [
+            {
+              "id": "13.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Applications",
+      "chapters": [
+        {
+          "number": 14,
+          "title": "Calculus",
+          "dir": "ch14",
+          "sections": [
+            {
+              "id": "14.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Linear Algebra",
+          "dir": "ch15",
+          "sections": [
+            {
+              "id": "15.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Probability and Statistics",
+          "dir": "ch16",
+          "sections": [
+            {
+              "id": "16.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Graph Theory",
+          "dir": "ch17",
+          "sections": [
+            {
+              "id": "17.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Physics",
+          "dir": "ch18",
+          "sections": [
+            {
+              "id": "18.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Computer Science",
+          "dir": "ch19",
+          "sections": [
+            {
+              "id": "19.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Engineering",
+          "dir": "ch20",
+          "sections": [
+            {
+              "id": "20.1",
+              "title": "Exercises",
+              "file": "01-exercises.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "demo",
+      "title": "Component demo (delete before publishing)",
+      "file": "content/_demo/demo.md"
+    }
+  ],
+  "frontmatter": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "file": "front/introduction.md"
+    }
+  ],
+  "backmatter": [
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "file": "back/conclusion.md"
+    },
+    {
+      "id": "appendix-a",
+      "title": "Appendix A: Solutions to Exercises",
+      "file": "back/appendix-a.md"
+    }
+  ]
+}
